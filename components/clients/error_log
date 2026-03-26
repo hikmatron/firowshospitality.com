@@ -1,0 +1,5 @@
+[28-Feb-2024 17:00:27 UTC] PHP Warning:  include(connection.html): failed to open stream: No such file or directory in /home/gq3lsk95x6xp/public_html/firowshospitality.com/components/clients/clients.php on line 35
+[28-Feb-2024 17:00:27 UTC] PHP Warning:  include(): Failed opening 'connection.html' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/gq3lsk95x6xp/public_html/firowshospitality.com/components/clients/clients.php on line 35
+[28-Feb-2024 17:00:27 UTC] PHP Notice:  Undefined variable: con in /home/gq3lsk95x6xp/public_html/firowshospitality.com/components/clients/clients.php on line 39
+[28-Feb-2024 17:00:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/gq3lsk95x6xp/public_html/firowshospitality.com/components/clients/clients.php on line 39
+[28-Feb-2024 17:00:27 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/gq3lsk95x6xp/public_html/firowshospitality.com/components/clients/clients.php on line 41
